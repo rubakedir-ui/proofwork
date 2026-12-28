@@ -1,0 +1,8 @@
+{
+  "address": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+  "chainId": 31337,
+  "network": "localhost",
+  "rpcUrl": "http://127.0.0.1:8545",
+  "deployedAt": "2026-12-27T17:18:50.590Z",
+  "deploymentTxHash": "0xe8ac97943f757c81561f5e3cffb3beaa8a59d20f8680c26cf2ce0fe2ae451af0"
+}
